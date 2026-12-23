@@ -1,0 +1,23 @@
+* {
+  box-sizing: border-box;
+}
+
+html,
+body {
+  margin: 0;
+  height: 100%;
+  background: #8ecae6;
+  overflow: hidden;
+}
+
+body {
+  display: grid;
+  place-items: center;
+}
+
+canvas {
+  display: block;
+  background: #8ecae6;
+  border-radius: 16px;
+  box-shadow: 0 16px 48px rgba(24, 64, 48, 0.18);
+}
